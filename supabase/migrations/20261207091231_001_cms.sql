@@ -127,7 +127,7 @@ grant execute on function cms.is_operator() to authenticated;
 grant execute on function cms.sync_onboarding_steps(uuid) to authenticated;
 
 -- ---------- FIRST OPERATOR: replace with YOUR Google account email (lowercase) ----------
-insert into cms.operators (email, display_name) values ('you@example.com', 'Platform Operator')
+insert into cms.operators (email, display_name) values ('jyotiaiupskilling@gmail.com', 'Platform Operator')
 on conflict do nothing;
 
 -- ---------- SEED: Product #1 - Household Expenses ----------
@@ -136,7 +136,7 @@ with p as (
     'household-expenses',
     'Household Expenses App',
     'Private household finance tracker. Each customer gets their own Supabase project, Google OAuth client and (optionally) their own LLM keys.',
-    'https://your-app.vercel.app',
+    'https://localhost:3000',
     '[
       {"key":"household_name","label":"Household name","required":true,"placeholder":"Smith Household"},
       {"key":"supabase_url","label":"Customer Supabase project URL","required":true,"placeholder":"https://abcdefgh.supabase.co"},
