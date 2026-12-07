@@ -1,0 +1,30 @@
+node_modules
+.next
+.env*
+!.env.example
+# Dependencies
+node_modules/
+__pycache__/
+venv/
+.venv/
+
+# Environment variables / Secrets
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Supabase
+.branches
+.temp
+
+# dotenvx
+.env.keys
+.env.local
+.env.*.local
+
+.github/workflows/production.yaml
+
+.github/workflows/staging.yaml
+config/household.config.json
