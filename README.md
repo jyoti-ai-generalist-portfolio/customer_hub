@@ -11,7 +11,7 @@ Operator-side customer management and onboarding (Next.js 15 + Supabase + Google
 6. `cp .env.example .env.local`, fill in the values (including `GMAIL_USER` and `GMAIL_APP_PASSWORD`), then `pnpm install && pnpm dev`.
 
 All module tables live in the `cms` schema, so the unrelated public tables (customer, orders, products...) are never touched.
-Only the "Register the household in the Control Plane" action uses the service role key, and only against the four Household Control-Plane tables.
+Only the "Register the household in the Control Plane" action uses the secret key, and only against the four Household Control-Plane tables.
 
 ## Adding a new product
 Products -> Add product -> build its checklist (mark steps Required or Optional) -> edit its welcome email template.
